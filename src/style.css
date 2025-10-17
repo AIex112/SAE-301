@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap");
+
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--ff-primary);
+}
+
+@layer base {
+  :root {
+    --ff-primary: "Inconsolata", monospace;
+  }
+  body {
+    font-family: "Inconsolata", monospace;
+  }
+}
